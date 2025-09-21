@@ -1,0 +1,239 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Times New Roman", Georgia, Serif;
+    line-height: 1.6;
+}
+
+
+.navbar {
+    background-color: #fff;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    margin: 0px 0px;
+    padding: 1rem 2rem;
+}
+
+.logo {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo a {
+    text-decoration: none;
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #333;
+    text-transform: uppercase;
+}
+
+.logo ul {
+    list-style: none;
+    display: flex;
+}
+
+.logo ul li {
+    margin-left: 1.5rem;
+}
+
+.logo ul li a {
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+    font-size: 1rem;
+}
+
+.logo ul li a:hover {
+    color: #4CAF50;
+}
+
+.img {
+    position: relative;
+    text-align: left;
+}
+
+.img img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.img h1 {
+    position: absolute;
+    bottom: 30px;
+    left: 30px;
+    color: rgb(87, 86, 86);
+    background-color: transparent;
+    padding: 10px 20px;
+    font-size: 3rem;
+}
+
+.about {
+    display: flex;
+    flex-wrap: wrap;
+    margin: 2rem 0;
+}
+
+.about>#img,
+.about>.about-contact {
+    flex: 1 1 50%;
+}
+
+.about>.menu {
+    flex: 1 1 100%;
+}
+
+#img img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.about-contact {
+    padding: 20px;
+}
+
+.about-contact h1 {
+    text-align: center;
+    font-size: 2rem;
+    margin-bottom: 0.5rem;
+}
+
+.about-contact h4 {
+    text-align: center;
+    font-style: italic;
+    color: #666;
+    margin-bottom: 1rem;
+}
+
+.about-contact p {
+    color: #555;
+    margin-bottom: 1rem;
+}
+
+.about-contact hr {
+    margin: 20px 0;
+    border: none;
+    border-top: 1px solid #eee;
+}
+
+
+.menu {
+    display: flex;
+    flex-wrap: wrap;
+    margin-bottom: 2rem;
+}
+
+.menu>#menu-contact,
+.menu>.menu-img {
+    flex: 1 1 50%;
+    padding: 20px;
+}
+
+#menu-contact h1 {
+    text-align: center;
+    font-size: 2rem;
+    margin-bottom: 0.5rem;
+}
+
+#menu-contact h3 {
+    margin: 10px 0 5px;
+    font-size: 1.25rem;
+}
+
+#menu-contact p {
+    margin: 0 0 15px;
+    color: #555;
+}
+
+.menu-img img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.menu-img hr {
+    margin: 20px 0;
+    border: none;
+    border-top: 1px solid #eee;
+}
+
+.Contact {
+    flex: 1 1 100%;
+    padding: 20px;
+}
+
+.Contact h1 {
+    text-align: center;
+    font-size: 2rem;
+    margin-bottom: 0.5rem;
+}
+
+.Contact p {
+    color: #555;
+    margin-bottom: 1rem;
+    text-align: justify;
+}
+
+.Contact h3 {
+    text-align: left;
+    color: rgb(133, 227, 250);
+    margin: 1rem 0;
+}
+
+.Contact input[type="name"],
+.Contact input[type="number"] {
+    width: 100%;
+    padding: 8px;
+    margin: 8px 0;
+    border: 1px solid #fcecec;
+    border-radius: 8px;
+    box-sizing: border-box;
+}
+
+.Contact input[type="datetime-local"],
+.Contact input[type="Message"] {
+    width: 100%;
+    padding: 8px;
+    margin: 8px 0;
+    border: 1px solid #fcecec;
+    border-radius: 8px;
+    box-sizing: border-box;
+}
+
+.Contact input[type="button"] {
+    background-color: #2cf0cf;
+    color: black;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.Contact input[type="button"]:hover {
+    background-color: #45a049;
+}
+
+.power {
+    flex: 1 1 100%;
+    text-align: center;
+    color: black;
+    background-color: #666;
+    font-size: 0.9rem;
+    padding: 20px;
+}
+
+.power a {
+    color: rgb(100, 245, 250);
+    text-decoration: none;
+}
+
+.power a:hover {
+    color: #9daf4c;
+    box-shadow: none;
+    
+}
